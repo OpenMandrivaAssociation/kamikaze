@@ -2,7 +2,7 @@
 
 Name:		    kamikaze
 Version:	    0.2
-Release:	    14
+Release:	    15
 Summary:	    An SCM query tool similar to Mozilla's tool, Bonsai
 License:	    Apache License
 Group:		    Networking/WWW
@@ -30,8 +30,8 @@ other tools.)
 
 %prep
 %setup -q -n %{name}
-%patch0 -p 1
-%patch1 -p 0
+%patch 0 -p 1
+%patch 1 -p 0
 
 %build
 
